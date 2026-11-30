@@ -93,7 +93,7 @@ export type Tone = keyof typeof tones;
 
 /**
  * Ba họ chữ. Giá trị là CSS variable do next/font sinh ra trong layout.tsx
- * (--ff-display / --ff-body / --ff-script / --ff-flourish; body là Inter) — đổi font thì sửa cả hai nơi.
+ * (--ff-display / --ff-body / --ff-script / --ff-flourish; body là Montserrat) — đổi font thì sửa cả hai nơi.
  *
  * Lưu ý tiếng Việt: chỉ chọn font có subset "vietnamese" trên Google Fonts.
  * Font script mua ngoài thường thiếu dấu (ơ, ư, đ, dấu chồng) nên không dùng

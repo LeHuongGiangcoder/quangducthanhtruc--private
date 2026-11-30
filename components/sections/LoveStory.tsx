@@ -111,7 +111,7 @@ export function LoveStory() {
 
                 <Reveal
                   delay={120}
-                  className={`flex flex-col gap-stack font-body text-stage-sm ${photoLeft ? "order-2" : "order-1"}`}
+                  className={`flex flex-col gap-stack text-center font-body text-stage-sm ${photoLeft ? "order-2" : "order-1"}`}
                 >
                   {chapter.body.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>
@@ -126,7 +126,7 @@ export function LoveStory() {
             một điểm của sợi chỉ (chạy thẳng qua lòng chung của hai nhẫn). */}
         <div className="stage-flow relative z-20 px-gutter pt-section pb-section">
           <Reveal className="grid grid-cols-[1fr_20%_1fr] items-center gap-stack font-body text-stage-sm">
-            <p className="text-right">{interlude[0]}</p>
+            <p className="text-center">{interlude[0]}</p>
             <div
               data-thread-pin
               data-thread-rest
@@ -134,7 +134,7 @@ export function LoveStory() {
               data-thread-out={RING_LENS.x}
               style={rings ? { aspectRatio: `${rings.width ?? 1} / ${rings.height ?? 1}` } : undefined}
             />
-            <p className="text-left">{interlude[1]}</p>
+            <p className="text-center">{interlude[1]}</p>
           </Reveal>
         </div>
 

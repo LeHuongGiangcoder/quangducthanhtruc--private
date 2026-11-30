@@ -66,6 +66,27 @@ export function Hero() {
           </Layer>
           <Layer name="ampersand" x={108} y={0} w={54} z={3} reveal="hero" />
         </Stage>
+
+        {/* Gợi ý kéo xuống: vạch dọc nối xuống mũi tên, mũi tên nhún nhẹ */}
+        <div
+          data-hero
+          data-reveal-delay={600}
+          aria-hidden
+          className="mt-block flex flex-col items-center text-tone-fg"
+        >
+          <span className="block h-10 w-px bg-current" />
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="-mt-1 size-5 motion-safe:animate-bob"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </div>
       </div>
     </SectionWrapper>
   );

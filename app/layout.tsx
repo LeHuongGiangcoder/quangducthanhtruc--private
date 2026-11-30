@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { Inter, Pinyon_Script } from "next/font/google";
+import { Montserrat, Pinyon_Script } from "next/font/google";
 
 import { meta } from "@/content/client";
 import { palette, themeCssVars } from "@/content/theme";
@@ -26,10 +26,10 @@ const benguiat = localFont({
 });
 
 /*
-  Chữ thường (body) đi Inter — một họ sans gọn, đủ subset vietnamese và có
+  Chữ thường (body) đi Montserrat — họ sans hình học, đủ subset vietnamese và có
   italic thật. Benguiat chỉ còn cho tiêu đề và tên.
 */
-const inter = Inter({
+const montserrat = Montserrat({
   variable: "--ff-body",
   subsets: ["latin", "vietnamese"],
   style: ["normal", "italic"],
@@ -76,7 +76,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang={meta.lang}
-      className={`${benguiat.variable} ${inter.variable} ${script.variable} ${flourish.variable}`}
+      className={`${benguiat.variable} ${montserrat.variable} ${script.variable} ${flourish.variable}`}
     >
       <head>
         {/* Token của content/theme.ts, in ra dưới dạng CSS variable */}
